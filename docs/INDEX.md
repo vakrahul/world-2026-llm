@@ -1,0 +1,15 @@
+# World-2026 Documentation Index
+
+- [Architecture](architecture.md)
+- [Training Metrics](training_metrics.md)
+- [Quantization (Q4_K_M)](quantization.md)
+- [Memory Optimizations](memory_optimizations.md)
+- [Hybrid Offline Memory](hybrid_memory.md)
+- [Local Setup (Ollama)](local_setup.md)
+- [Hardware Benchmarks](hardware_benchmarks.md)
+- [Temporal Boundaries](temporal_boundaries.md)
+- [Evaluation Methodology](evaluation_methodology.md)
+- [Known Limitations](limitations.md)
+- [Model Access](model_access.md)
+- [Research References](research_references.md)
+- [Glossary](glossary.md)
