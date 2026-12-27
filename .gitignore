@@ -1,0 +1,13 @@
+# Keep all private code, datasets, checkpoints, and large model binaries out of GitHub
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.jsonl
+*.csv
+*.py
+*.ipynb
+data/
+checkpoints*/
+__pycache__/
+.env
